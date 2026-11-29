@@ -13,3 +13,14 @@
 A large list of free AI resources, tools, APIs and more.
 
 </div>
+
+Creating an app with AI for free is possible by using free resources & tools!
+
+Here's a possible tool-list:
+
+| Tool | Usage | Website | Status |
+| ---- | ----- | ------- | ------ |
+| Freebuff | The coding agent (just like Claude Code). See [Freebuff Doc](FREEBUFF.md) for more information. | https://freebuff.com | Active |
+| UnoRouter | LLM API. Has free models like DeepSeek, Qwen, Nemotron, Haiku 5.5 & GPT-6 Luna. | https://unorouter.com | Active |
+| isroot | The subdomain service. Make your project available to the global Internet. | https://isroot.in | Active |
+| GitHub | Code & version control hosting, automation & collaboration. A must-have for developers. | https://github.com | Active |
